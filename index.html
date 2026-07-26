@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Yulia Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-card">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">BROWSER PLATFORMER</p>
+          <h1>Super Yulia Adventure</h1>
+        </div>
+        <button id="soundButton" class="sound-button" type="button">🔊 Звук включён</button>
+      </header>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="1100" height="650"></canvas>
+
+        <div id="startScreen" class="overlay visible">
+          <div class="panel">
+            <p class="badge">ОДИН ЯРКИЙ УРОВЕНЬ</p>
+            <h2>Super Yulia Adventure</h2>
+            <p>
+              Собирай монеты, прыгай на врагов и доберись до финишного флага.
+            </p>
+            <button id="startButton" class="primary-button" type="button">Начать игру</button>
+            <div class="controls">
+              <span>← → / A D — движение</span>
+              <span>Пробел / W / ↑ — прыжок</span>
+              <span>R — заново</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="finishScreen" class="overlay">
+          <div class="panel">
+            <p id="finishBadge" class="badge">ПОБЕДА</p>
+            <h2 id="finishTitle">Уровень пройден!</h2>
+            <p id="finishText"></p>
+            <button id="restartButton" class="primary-button" type="button">Сыграть ещё раз</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="game-footer">
+        <span>Без картинок и музыкальных файлов — всё создаётся кодом</span>
+        <span>HTML • CSS • JavaScript</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
